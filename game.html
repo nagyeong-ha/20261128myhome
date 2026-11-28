@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>게임 | WINTER STAR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a class="logo" href="index.html">WINTER STAR <span>✦</span></a>
+    <nav>
+        <a href="index.html">홈</a>
+        <a class="active" href="game.html">게임</a>
+        <a href="about.html">나의 소개</a>
+        <a href="location.html">오시는 길</a>
+    </nav>
+</header>
+
+<main>
+    <section class="page-intro">
+        <p class="kicker">A SMALL BREAK</p>
+        <h1>별 모으기</h1>
+        <p>별을 클릭해 반짝임을 모아보세요.</p>
+    </section>
+
+    <section class="content">
+        <div class="panel game">
+            <h2>오늘의 별빛</h2>
+
+            <div class="score">
+                SCORE <strong id="score">0</strong>
+            </div>
+
+            <button class="star-button" id="star">✦</button>
+
+            <p id="message">별을 누르면 점수가 올라갑니다.</p>
+
+            <button class="btn" id="reset">다시 시작</button>
+        </div>
+    </section>
+</main>
+
+<footer>WINTER STAR · MERRY CHRISTMAS</footer>
+
+<script>
+let score = 0;
+
+document.getElementById("star").onclick = function() {
+    score++;
+    document.getElementById("score").textContent = score;
+    document.getElementById("message").textContent =
+        "반짝! 별 하나를 모았어요.";
+};
+
+document.getElementById("reset").onclick = function() {
+    score = 0;
+    document.getElementById("score").textContent = score;
+    document.getElementById("message").textContent =
+        "별을 누르면 점수가 올라갑니다.";
+};
+</script>
+
+</body>
+</html>

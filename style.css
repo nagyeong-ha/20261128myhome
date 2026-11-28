@@ -1,0 +1,290 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --red: #b52d3b;
+    --ink: #282426;
+    --muted: #777174;
+    --line: #eee8e8;
+    --soft: #faf7f7;
+    --gold: #d4b45f;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: white;
+    color: var(--ink);
+    font-family: 'Noto Sans KR', sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+header {
+    height: 76px;
+    border-bottom: 1px solid var(--line);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
+}
+
+.logo {
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+    color: var(--red);
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    font-size: 13px;
+    color: #625b5d;
+    padding: 9px 0;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--red);
+    border-bottom: 1px solid var(--red);
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 68px 28px 88px;
+}
+
+.hero {
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--line);
+    padding: 10px 4% 55px;
+}
+
+.kicker {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: var(--red);
+    font-weight: 600;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.3;
+    font-weight: 500;
+    margin: 22px 0 16px;
+}
+
+.hero h1 span {
+    color: var(--red);
+}
+
+.hero p,
+.page-intro p {
+    font-size: 14px;
+    line-height: 2;
+    color: var(--muted);
+}
+
+.hero-star {
+    font-size: 180px;
+    color: var(--gold);
+    padding: 0 4%;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 27px;
+    background: var(--red);
+    color: white;
+    padding: 12px 22px;
+    font-size: 12px;
+    border: none;
+    cursor: pointer;
+}
+
+.section {
+    padding: 55px 4% 0;
+}
+
+.section h2 {
+    font-size: 21px;
+    font-weight: 500;
+    margin-bottom: 24px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+}
+
+.card {
+    padding: 23px 21px;
+    border: 1px solid var(--line);
+    min-height: 145px;
+}
+
+.card span {
+    font-size: 21px;
+    color: var(--red);
+}
+
+.card h3 {
+    font-size: 15px;
+}
+
+.card p,
+.panel p {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 2;
+}
+
+.page-intro {
+    padding: 24px 4% 38px;
+    border-bottom: 1px solid var(--line);
+}
+
+.page-intro h1 {
+    font-size: 38px;
+    font-weight: 500;
+}
+
+.content {
+    padding: 36px 4% 0;
+}
+
+.panel {
+    border: 1px solid var(--line);
+    padding: 28px;
+}
+
+.profile {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 25px;
+}
+
+.profile-mark {
+    background: var(--soft);
+    display: grid;
+    place-items: center;
+    min-height: 230px;
+    color: var(--gold);
+    font-size: 90px;
+}
+
+.tags {
+    display: flex;
+    gap: 8px;
+    margin-top: 18px;
+}
+
+.tag {
+    font-size: 11px;
+    background: var(--soft);
+    padding: 7px 11px;
+    border: 1px solid var(--line);
+}
+
+.game {
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.score strong {
+    font-size: 28px;
+    color: var(--red);
+}
+
+.star-button {
+    border: none;
+    background: none;
+    color: var(--gold);
+    font-size: 100px;
+    cursor: pointer;
+}
+
+.map-placeholder {
+    min-height: 230px;
+    background: var(--soft);
+    border: 1px solid var(--line);
+    display: grid;
+    place-items: center;
+    text-align: center;
+    color: var(--muted);
+}
+
+.map-placeholder b {
+    display: block;
+    color: var(--red);
+    margin-bottom: 8px;
+}
+
+.details {
+    margin-top: 22px;
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    gap: 12px;
+    font-size: 13px;
+}
+
+.details dd {
+    margin: 0;
+    color: var(--muted);
+}
+
+footer {
+    border-top: 1px solid var(--line);
+    text-align: center;
+    padding: 25px;
+    color: #aaa;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+@media(max-width:650px) {
+    header {
+        height: auto;
+        padding: 20px;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-star {
+        font-size: 90px;
+    }
+
+    .cards,
+    .profile {
+        grid-template-columns: 1fr;
+    }
+}
